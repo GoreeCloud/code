@@ -3,7 +3,7 @@
 from dataclasses import replace
 import unittest
 
-from goreecloud_code.publication import (
+from goreecloud_git.publication import (
     Approval, Candidate, Check, Classification, Decision, Evidence, Kind, Policy, evaluate,
 )
 
