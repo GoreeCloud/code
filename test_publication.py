@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run with python3 -m unittest -v test_publication."""
 
 from dataclasses import replace

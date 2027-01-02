@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offline publication preflight for GoreeCloud Git (Python 3.11+).
 
 The trusted caller supplies current policy, active approvals and scanner
